@@ -1,0 +1,73 @@
+🔗 Constraint Anchors (connect views to parent or siblings)
+app:layout_constraintTop_toTopOf
+
+app:layout_constraintTop_toBottomOf
+
+app:layout_constraintBottom_toTopOf
+
+app:layout_constraintBottom_toBottomOf
+
+app:layout_constraintStart_toStartOf
+
+app:layout_constraintStart_toEndOf
+
+app:layout_constraintEnd_toStartOf
+
+app:layout_constraintEnd_toEndOf
+
+app:layout_constraintLeft_toLeftOf
+
+app:layout_constraintLeft_toRightOf
+
+app:layout_constraintRight_toLeftOf
+
+app:layout_constraintRight_toRightOf
+
+app:layout_constraintBaseline_toBaselineOf
+
+
+📐 Margins and Bias (fine-tune positioning)
+android:layout_marginStart, layout_marginEnd, layout_marginTop, layout_marginBottom
+
+app:layout_constraintHorizontal_bias
+
+app:layout_constraintVertical_bias
+
+
+📏 Size Constraints (control width/height behavior)
+app:layout_constraintWidth_default, layout_constraintHeight_default
+
+app:layout_constraintWidth_min, layout_constraintHeight_min
+
+app:layout_constraintWidth_max, layout_constraintHeight_max
+
+app:layout_constraintDimensionRatio
+
+🔄 Chains (distribute space between multiple views)
+app:layout_constraintHorizontal_chainStyle
+
+app:layout_constraintVertical_chainStyle
+
+Values: spread, spread_inside, packed
+
+📊 Guidelines and Barriers (invisible helpers for alignment)
+android:orientation="vertical|horizontal" (for guidelines)
+
+app:layout_constraintGuide_begin
+
+app:layout_constraintGuide_end
+
+app:layout_constraintGuide_percent
+
+app:barrierDirection
+
+app:constraint_referenced_ids
+
+⚙️ Other Useful Attributes
+app:layout_editor_absoluteX, layout_editor_absoluteY (used in design editor)
+
+app:layout_goneMarginStart, layout_goneMarginEnd, etc.
+
+app:layout_constrainedWidth, layout_constrainedHeight  
+  
+  
